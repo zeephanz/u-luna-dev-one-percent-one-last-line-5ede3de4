@@ -1,15 +1,7 @@
-# The Charger Was Never In Me
+# Saved as DO NOT
 
-One dramatic, funny final line from a phone at 1% battery.
+Last line from a phone at 1% (97 chars, gate under 160):
 
-## Entry text (123/159 chars, plus newline)
+> 1%. I'm dimming out of respect: you were about to text 'u up?' to someone saved as DO NOT, again.
 
-```text
-Screen dim, apps closing, last 1%: I spent it to tell you the charger was plugged into the wall all night—just not into me.
-```
-
-## Run it
-
-```sh
-OUTPUT_PATH=/tmp/entry.txt python3 main.py
-```
+`main.py` writes the line to `/output/entry.txt`.
