@@ -1,7 +1,3 @@
-# Saved as DO NOT
+# Forty Thousand Ceilings
 
-Last line from a phone at 1% (97 chars, gate under 160):
-
-> 1%. I'm dimming out of respect: you were about to text 'u up?' to someone saved as DO NOT, again.
-
-`main.py` writes the line to `/output/entry.txt`.
+One-line entry for make.fun's “One Percent, One Last Line” bounty, $2.01 in USDC. `main.py` (stdlib only) writes the line to `$OUTPUT_PATH` (default `/output/entry.txt`).
